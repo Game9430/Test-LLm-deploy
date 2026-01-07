@@ -1,0 +1,10 @@
+streamlit
+tensorflow 
+pillow 
+jinja2
+gradio
+numpy
+deep-translator
+transformers
+torch
+huggingface_hub
